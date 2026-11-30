@@ -79,9 +79,8 @@ Because backend is where the real engine lives.
 
 I'm always open to advice, mentorship, collaboration, or just talking code. If you're a developer who's been through this journey, I'd love to learn from you.
 
-- 📧 Email: [your-email@gmail.com](mailto:your-email@gmail.com)
-- 💼 LinkedIn: [Your Name](https://www.linkedin.com/in/your-profile)
-- 💬 Telegram: [@your_username](https://t.me/your_username)
+- 📧 Email: [ali.py.mohammadi@gmail.com](mailto:ali.py.mohammadi@gmail.com)
+- 💬 Telegram: [Ali_dev_121](https://t.me/Ali_dev_121)
 
 ---
 
